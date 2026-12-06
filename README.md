@@ -1,6 +1,6 @@
 # IG2P-RDM: Integrated G2P Resilient Disbursement Model
 
-Repositori reproduksibilitas (*model, dataset, serta hasil testing & evaluasi*) untuk penelitian **"Analisis Mekanisme Penyaluran dan Faktor Kegagalan Pencairan Bantuan Tunai Pemerintah Tahun 2026"** (*Studi Komparatif BSU dan BLT Kesra Rp900.000*).
+Repositori reproduksibilitas (*model, dataset, serta hasil testing & evaluasi*) untuk penelitian **"Implementasi Integrated G2P Resilient Disbursement Model (IG2P-RDM) Berbasis Simulasi Kebijakan Sintetis dan Stress-Testing untuk Mitigasi Kegagalan Penyaluran Bantuan Tunai Pemerintah"** (*Studi Komparatif BSU Permenaker No. 16 Tahun 2026 dan BLT Kesra Desil 1–4 DTSEN Inpres No. 4 Tahun 2025*).
 
 ---
 
