@@ -596,7 +596,7 @@ def get_parameter_table():
             "Proporsi Program & Nominal Bantuan",
             "BSU 45%, BLT Kesra 55%; Rp900.000 (rapel 3 bulan)",
             "BSU 45%, BLT Kesra 55%; Rp900.000 (rapel 3 bulan)",
-            "Permenaker No. 16 Tahun 2026 & skema rapel BLT Kesra triwulan IV 2026.",
+            "Permenaker No. 16 Tahun 2026 & skema rapel BLT Kesra Desil 1–4 DTSEN (Inpres No. 4/2025).",
         ],
         [
             "Populasi & Demografi",

@@ -256,7 +256,7 @@ def generate_simulation_flowchart(filename="Gambar_1_Flowchart_Simulasi.png"):
     ax.add_patch(FancyBboxPatch((67.0, 4.3), 30.5, 5.2, boxstyle="round,pad=0.2,rounding_size=0.5",
                                 facecolor="#F8FAFC", edgecolor="#94A3B8", lw=0.9))
     ax.text(68.2, 8.5, "Skenario Uji Sensitivitas (Stress-Testing):", fontsize=7.0, fontweight="bold", color=C_NAVY)
-    ax.text(68.2, 6.0, "S0: Baseline | S1: Data Shock +25%\nS2: Severe Shock +50% & Unbanked +20%\nS3: Degradasi API 80% & SLA Pos 5 Hari",
+    ax.text(68.2, 6.0, "S0: Baseline | S1: Data Shock +25%\nS2: Severe Shock +50% & Unbanked +20% Rel.\nS3: Degradasi API 80% & SLA Pos 5 Hari",
             fontsize=6.5, va="center", color="#334155", linespacing=1.25)
 
     plt.tight_layout()
@@ -313,7 +313,7 @@ def generate_architecture_diagram(filename="Gambar_2_Arsitektur_IG2P_RDM.png"):
     draw_box(6, 55.5, 40, 8.2, "Produsen Data BSU (Kemnaker & BPJS TK)",
              "Daftar pekerja formal aktif, batas upah, & nomor rekening awal", bg="#EFF6FF", edge="#1D4ED8", title_color="#1E3A8A")
     draw_box(54, 55.5, 40, 8.2, "Produsen Data BLT Kesra (Kemensos / DTSEN)",
-             "Daftar keluarga prasejahtera/rentan (Desil 1–2) lintas daerah", bg="#EFF6FF", edge="#1D4ED8", title_color="#1E3A8A")
+             "Daftar keluarga prasejahtera/rentan (Desil 1–4) lintas daerah", bg="#EFF6FF", edge="#1D4ED8", title_color="#1E3A8A")
 
     gw = mpatches.FancyBboxPatch((6, 43), 88, 9.8, boxstyle="round,pad=0.4,rounding_size=1.0",
                                  facecolor="#FFFFFF", edgecolor="#1E3A5F", linewidth=1.3)
@@ -357,7 +357,7 @@ def generate_architecture_diagram(filename="Gambar_2_Arsitektur_IG2P_RDM.png"):
 
     pillars = [
         ("EIF Legal & Privasi", "PKS Lintas Instansi &\nUU 27/2022 Pelindungan Data"),
-        ("EIF Semantik & SLA", "Standar Satu Data &\nRekonsiliasi Retur T+2"),
+        ("EIF Semantik & SLA", "Standar Satu Data &\nRekonsiliasi Retur T+1"),
         ("Keamanan Siber (NIST)", "OAuth 2.0, mTLS, Enkripsi,\n& Immutable Audit Log"),
         ("Human-in-the-Loop", "Kanal Sanggah Desa untuk\nPemulihan False Exclusion"),
     ]
