@@ -9,6 +9,8 @@ Synchronized Filenames matching manuscript figure order (Gambar 1 - Gambar 6):
   6. Gambar_6_Analisis_Sensitivitas_Stress_Testing.png (Bab 3.4 - Tren S0-S3)
 """
 
+import sys
+from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -16,6 +18,13 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from matplotlib.patches import Polygon, FancyBboxPatch
+
+MODEL_DIR = Path(__file__).resolve().parent
+ROOT_DIR = MODEL_DIR.parent
+FIG_DIR = ROOT_DIR / "evaluation" / "figures"
+if str(MODEL_DIR) not in sys.path:
+    sys.path.insert(0, str(MODEL_DIR))
+
 import ig2p_simulation_pipeline as sim
 
 # Consistent publication-ready matplotlib defaults
@@ -813,19 +822,22 @@ def generate_sensitivity_chart(summaries, filename="Gambar_6_Analisis_Sensitivit
     print(f"[OK] Saved {filename}")
 
 
-def generate_all_figures(datasets=None, summaries=None, disagg=None):
+def generate_all_figures(datasets=None, summaries=None, disagg=None, output_dir=None):
     if datasets is None or summaries is None or disagg is None:
         datasets, summaries, disagg = sim.run_all_scenarios()
+
+    out_dir = Path(output_dir) if output_dir is not None else FIG_DIR
+    out_dir.mkdir(parents=True, exist_ok=True)
 
     df_s0 = datasets["S0"]
     summary_s0 = summaries["S0"]["summary"]
 
-    generate_simulation_flowchart("Gambar_1_Flowchart_Simulasi.png")
-    generate_architecture_diagram("Gambar_2_Arsitektur_IG2P_RDM.png")
-    generate_evaluation_simpul_chart(df_s0, "Gambar_3_Evaluasi_Simulasi_IG2P_RDM.png")
-    generate_duration_boxplot(df_s0, summary_s0, disagg, "Gambar_4_Boxplot_Durasi_Pencairan.png")
-    generate_regional_disparity_chart(df_s0, "Gambar_5_Disparitas_Wilayah_Waktu_Cair.png")
-    generate_sensitivity_chart(summaries, "Gambar_6_Analisis_Sensitivitas_Stress_Testing.png")
+    generate_simulation_flowchart(str(out_dir / "Gambar_1_Flowchart_Simulasi.png"))
+    generate_architecture_diagram(str(out_dir / "Gambar_2_Arsitektur_IG2P_RDM.png"))
+    generate_evaluation_simpul_chart(df_s0, str(out_dir / "Gambar_3_Evaluasi_Simulasi_IG2P_RDM.png"))
+    generate_duration_boxplot(df_s0, summary_s0, disagg, str(out_dir / "Gambar_4_Boxplot_Durasi_Pencairan.png"))
+    generate_regional_disparity_chart(df_s0, str(out_dir / "Gambar_5_Disparitas_Wilayah_Waktu_Cair.png"))
+    generate_sensitivity_chart(summaries, str(out_dir / "Gambar_6_Analisis_Sensitivitas_Stress_Testing.png"))
     return datasets, summaries, disagg
 
 

@@ -4,9 +4,13 @@ Supports Baseline (S0), Stress-Testing Scenarios (S1-S3), Program Disaggregation
 and Automatic Parameter & Results Export.
 """
 
+from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy import stats
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DATASET_DIR = ROOT_DIR / "dataset"
 
 
 def run_simulation(
@@ -733,7 +737,7 @@ if __name__ == "__main__":
     datasets, summaries, disagg = run_all_scenarios()
 
     # Validasi Baseline S0 terhadap CSV eksisting
-    df_orig = pd.read_csv("Dataset_Simulasi_IG2P_RDM_2026_10000.csv")
+    df_orig = pd.read_csv(DATASET_DIR / "Dataset_Simulasi_IG2P_RDM_2026_10000.csv")
     assert datasets["S0"].equals(df_orig), "PERINGATAN: Dataset S0 berbeda dari baseline eksisting!"
     print("[VERIFIED] Dataset S0 100% BIT-FOR-BIT IDENTIK dengan Dataset Baseline Eksisting!\n")
 
