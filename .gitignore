@@ -16,12 +16,15 @@ __pycache__/
 .DS_Store
 ~$*
 
-# Hanya tampilkan Model & Dataset di GitHub; kecualikan naskah, gambar, dan skrip generator laporan
+# Kecualikan dokumen naskah Word, template, dan skrip generator makalah
 *.docx
-*.png
 generator_*.py
-generate_journal_figures.py
 Makalah_Lengkap_IG2P_RDM_Smart_Government_2026_FINAL.ipynb
 Dataset_Simulasi_Penyaluran_BSU_BLT_Kesra_2026_10000-v2.xlsx
-Hasil_Analisis_Lengkap_IG2P_RDM_Jurnal.xlsx
-Tabel_*.csv
+
+# Kecualikan gambar versi lama / duplikat (pertahankan hanya Gambar_1..Gambar_6 final jurnal)
+fig_*.png
+Gambar_1_Arsitektur_IG2P_RDM.png
+Gambar_2_Evaluasi_Empiris_IG2P_RDM.png
+Gambar_3_Disparitas_Wilayah_Waktu_Cair.png
+Gambar_4_Flowchart_Mekanisme_IG2P_RDM.png

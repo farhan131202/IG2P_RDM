@@ -1,0 +1,5 @@
+Skenario Pengujian,Cair Konv. (%),Cair IG2P (%),Selisih (Poin %),Waktu Konv. (Hari),Waktu IG2P (Hari),Penurunan Gagal Cair / Exclusion Error (%)
+S0 — Baseline (Kondisi Normal),"67,02%","91,00%","+23,98","14,49","4,08","88,46% (25,78% → 2,97%)"
+S1 — Moderate Data Shock (+25%),"61,62%","90,66%","+29,03","15,80","4,34","89,03% (31,15% → 3,42%)"
+S2 — Severe Systemic Shock (+50% & Unbanked +20% Relatif),"59,10%","89,51%","+30,41","16,50","4,77","87,50% (34,24% → 4,28%)"
+"S3 — Infrastructure Friction (API 80%, SLA 5 Hari)","67,02%","89,97%","+22,95","14,49","5,04","84,48% (25,78% → 4,00%)"
