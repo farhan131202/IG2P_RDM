@@ -15,3 +15,13 @@ __pycache__/
 # macOS & Microsoft Office temporary lock files
 .DS_Store
 ~$*
+
+# Hanya tampilkan Model & Dataset di GitHub; kecualikan naskah, gambar, dan skrip generator laporan
+*.docx
+*.png
+generator_*.py
+generate_journal_figures.py
+Makalah_Lengkap_IG2P_RDM_Smart_Government_2026_FINAL.ipynb
+Dataset_Simulasi_Penyaluran_BSU_BLT_Kesra_2026_10000-v2.xlsx
+Hasil_Analisis_Lengkap_IG2P_RDM_Jurnal.xlsx
+Tabel_*.csv
